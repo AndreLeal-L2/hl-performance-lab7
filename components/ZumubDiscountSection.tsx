@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Copy, ShoppingBag } from "lucide-react";
+import { Copy } from "lucide-react";
 import RevealOnScroll from "./RevealOnScroll";
 
 export default function ZumubDiscountSection() {
@@ -12,8 +12,8 @@ export default function ZumubDiscountSection() {
       <div className="max-w-5xl mx-auto px-6">
         <RevealOnScroll>
           <div className="glass-card p-8 md:p-12 text-center">
-            <div className="w-16 h-16 rounded-full bg-[#8A2BE2] flex items-center justify-center mx-auto mb-6">
-              <ShoppingBag className="w-8 h-8 text-white" />
+            <div className="w-16 h-16 rounded-full bg-[#8A2BE2] flex items-center justify-center mx-auto mb-6 overflow-hidden">
+              <img src="/image.png" alt="Logo" className="w-10 h-10 object-contain" />
             </div>
 
             <span className="text-[#A855F7] text-sm uppercase tracking-widest font-medium">
