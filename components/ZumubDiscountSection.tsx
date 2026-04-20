@@ -5,7 +5,7 @@ import { Copy, ShoppingBag } from "lucide-react";
 import RevealOnScroll from "./RevealOnScroll";
 
 export default function ZumubDiscountSection() {
-  const code = "HLZUMUB";
+  const code = "HENRILEONARDO";
 
   return (
     <section className="relative py-20 overflow-hidden">
