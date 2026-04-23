@@ -9,7 +9,6 @@ export default function Footer() {
 
   const socialLinks = [
     { icon: Instagram, href: "https://www.instagram.com/henri.performance/", label: "Instagram" },
-    { icon: Youtube, href: "#", label: "YouTube" },
     { icon: Mail, href: "mailto:hlperformance.team7@gmail.com", label: "Email" },
   ];
 
