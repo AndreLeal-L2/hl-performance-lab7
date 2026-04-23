@@ -27,11 +27,11 @@ export default function ZumubDiscountSection() {
             </p>
 
             <motion.div
-              className="mt-8 inline-flex items-center gap-3 rounded-full border border-[#8A2BE2]/40 bg-[#8A2BE2]/10 px-6 py-4"
+              className="mt-8 inline-flex items-center gap-2 sm:gap-3 rounded-full border border-[#8A2BE2]/40 bg-[#8A2BE2]/10 px-4 sm:px-6 py-3 sm:py-4"
               whileHover={{ scale: 1.02 }}
             >
-              <Copy className="w-5 h-5 text-[#C084FC]" />
-              <span className="font-display text-2xl font-bold tracking-widest text-white">
+              <Copy className="w-4 h-4 sm:w-5 sm:h-5 text-[#C084FC]" />
+              <span className="font-display text-lg sm:text-2xl font-bold tracking-widest text-white">
                 {code}
               </span>
             </motion.div>

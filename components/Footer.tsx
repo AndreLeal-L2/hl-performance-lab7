@@ -8,9 +8,9 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: Instagram, href: "#", label: "Instagram" },
+    { icon: Instagram, href: "https://www.instagram.com/henri.performance/", label: "Instagram" },
     { icon: Youtube, href: "#", label: "YouTube" },
-    { icon: Mail, href: "mailto:contacto@hlperformance.com", label: "Email" },
+    { icon: Mail, href: "mailto:hlperformance.team7@gmail.com", label: "Email" },
   ];
 
   const footerLinks = [
